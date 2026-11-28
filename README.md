@@ -1,4 +1,4 @@
-# Canon EOS R7 / R10 / R100 Shutter Counter (offline)
+<img width="1280" height="304" alt="изображение" src="https://github.com/user-attachments/assets/fb8ef7c1-44cf-4e7b-ac73-4477c64086d2" /># Canon EOS R7 / R10 / R100 Shutter Counter (offline)
 
 [English](#english) | [Русский](#русский)
 
@@ -31,7 +31,7 @@ python3 -m http.server 8000 --directory docs
 ES modules do not load from `file://` in current browsers, so use a local HTTP
 server as shown above.
 
-The utility has a browser-based version. It can be found at - `https://4eloveek.github.io/canon-r-shutter-checker/`
+The utility has a browser-based version. It can be found at - `https://canon.cpet.cc.cd`
 
 ### Supported models and evidence
 
@@ -401,7 +401,7 @@ python3 -m http.server 8000 --directory docs
 ES-модули не загружаются через `file://` в текущих браузерах, поэтому
 используйте локальный HTTP-сервер, как показано выше.
 
-У утилиты есть браузерная версия. Она находится по адресу - `https://4eloveek.github.io/canon-r-shutter-checker/`
+У утилиты есть браузерная версия. Она находится по адресу - `https://canon.cpet.cc.cd`
 
 ### Поддерживаемые модели и доказательства
 
