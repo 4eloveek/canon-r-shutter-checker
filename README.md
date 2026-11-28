@@ -1,4 +1,3 @@
-<img width="1280" height="304" alt="изображение" src="https://github.com/user-attachments/assets/fb8ef7c1-44cf-4e7b-ac73-4477c64086d2" /># Canon EOS R7 / R10 / R100 Shutter Counter (offline)
 
 [English](#english) | [Русский](#русский)
 
